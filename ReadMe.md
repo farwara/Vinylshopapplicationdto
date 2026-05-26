@@ -1,3 +1,39 @@
+# VinylShop Spring Boot API
+
+This project is a Spring Boot REST API for managing genres and publishers in a vinyl shop application.
+
+## Features
+- CRUD operations for Genres
+- CRUD operations for Publishers
+- DTO mapping
+- Validation
+- Exception handling
+- H2 Database
+- Postman tested
+
+## Technologies
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- Maven
+- H2 Database
+
+## Endpoints
+
+### Genres
+- GET /genres
+- GET /genres/{id}
+- POST /genres
+- PUT /genres/{id}
+- DELETE /genres/{id}
+
+### Publishers
+- GET /publishers
+- GET /publishers/{id}
+- POST /publishers
+- PUT /publishers/{id}
+- DELETE /publishers/{id}
+
 # Inleiding
 Je hebt in de vorige opdracht voor `GenreEntity` een Controller, Service en Repository gemaakt.
 Je hebt hetzelfde gedaan voor de `PublisherEntity`.
